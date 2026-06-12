@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>project managment System</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="container">
+
+  <div class="your-task">
+<h2>Your project</h2>
+
+<div class="project-name">
+  <ol id="name-project"></ol>
+</div>
+  </div>
+  <div class="project-dashboard">
+<div class="upper-project-dashboard">
+  <h1>Welcome Back <br> Project Dashboard</h1>
+
+<button id="openBtn"> +Create Project</button>
+
+<div id="popupOverlay" class="overlay">
+
+  <div class="popup-box">
+    <div class="upper-popup">
+<input type="text" placeholder=" Project Name.." class="inputfield" id="input-one">
+<input type="text" placeholder="Project Description" class="inputfield" id="input-two">
+<input type="text" placeholder="Add yout task" class="inputfield" id="input-three"> 
+    </div>
+<div class="popup-down">
+    <button id="closeBtn">Submit</button>
+</div>
+</div>
+</div>
+
+
+</div>
+<div class="bellow-project-dashboard">
+  <h2>Project Detail</h2>
+  <div class="project-flex">
+     <ul id="Project-Detail">
+    
+  </ul>
+  <button id="deleteBtn">Delete</button>
+  </div>
+  
+  <div id="below-button">
+  
+    <div id="down-section">
+    <input type="text" name="" id="input-add-task" placeholder="Enter your task">
+    <button id="addbutton">addTask</button>
+    
+    </div>
+    <!-- <button id="confirmbutton">confirm</button> -->
+  </div>
+</div>
+
+  </div>
+</div>
+</body>
+<script type="module" src="script.js"></script>
+</html>

@@ -1,0 +1,233 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.container{
+  background-color: rgb(242, 239, 239);
+  height: 100vh;
+  display: flex;
+ justify-content: flex-start;
+}
+.your-task{
+  border: 2px solid gray;
+    width: 35%;
+    background-color: rgb(29, 27, 27);
+    
+}
+.your-task h2{
+  color: aliceblue;
+}
+.project-dashboard{
+      width: 65%;
+    display: flex;
+    flex-direction: column;
+    
+    margin: 20px;
+}
+.upper-project-dashboard{
+      display: flex;
+    justify-content: space-between;
+}
+.bellow-project-dashboard{
+  margin-top: 100px;
+    border: 2px solid gray;
+    height: 70vh;
+    padding: 20px;
+    overflow: auto;
+}
+.bellow-project-dashboard ul{
+  font-size: 20px;
+ 
+
+}
+.your-task h2{
+  margin: 20px;
+}
+
+.upper-project-dashboard button{
+      width: 21%;
+    height: 48%;
+    border: 2px solid #90eb90;
+    background-color: #90eb90;
+    cursor: pointer;
+}
+
+
+.overlay {
+  display: none; 
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); 
+  z-index: 1000;
+}
+
+#down-section{
+  display: none;
+}
+
+.popup-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  height: 50vh;
+    width: 50%;
+        display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.upper-popup{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+}
+.upper-popup input{
+  height: 50px;
+    font-size: 16px;
+    border: 2px solid darkgrey;
+    border-radius: 12px;
+}
+.popup-down button{
+    height: 35px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    background-color: #3a43b1;
+    border: 2px solid;
+}
+.project-list-class{
+color: white;
+font-size: 25px;
+margin-top: 15px;
+    cursor: pointer;
+
+}
+#name-project{
+margin-left: 35px;
+}
+
+#Project-Detail{
+ width: 85%;
+  list-style-type: none;
+}
+.h3-class{
+  margin-top: 30px;
+}
+#addbutton{
+  background-color: #90eb90;
+  width: 100px;
+  height: 30px;
+border-radius: 5px;
+}
+#confirmbutton{
+  background-color: blue;
+  color: white;
+  width: 100px;
+  height: 30px;
+  border-radius: 5px;
+}
+.project-flex{
+  display: flex;
+justify-content: space-between;
+}
+
+#deleteBtn{
+display: none;
+}
+#input-add-task{
+      height: 26px;
+    margin: 10px;
+    padding: 2px;
+}
+.project-heading{
+/* margin: 10px 0; */
+    color: crimson;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1a202c;
+    letter-spacing: -0.025em;
+    text-transform: uppercase;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #26262b;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+.project-description{
+color: darkslategrey;
+margin: 10px 0;
+height: auto;               
+min-height: 120px;         
+max-height: 120px;     
+  overflow: auto; 
+  box-sizing: border-box;
+  border: 2px solid;
+}
+.project-task{
+margin: 10px 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1a202c;
+    letter-spacing: -0.025em;
+    text-transform: uppercase;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #26262b;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+.task-ul{
+  list-style-type: none;
+}
+.detail-project-list{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  background-color: #ffffff;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+.EditButton{
+   border-radius: 11px;
+    background-color: green;
+    border: 2px solid green;
+    margin: 10px;
+    position: static;
+    left: 400px;
+    height: 20px;
+    width: 49px;
+    color: white;
+}
+#deleteBtn{
+  height: 30px;
+width: 50px;
+background-color: rgb(245, 51, 51);
+color: aliceblue;
+}
+.completeTask{
+  background-color: burlywood;
+    width: 60px;
+    border-radius: 27px;
+
+}
+.completeTask.completed{
+  background-color: red;
+  color: white;
+  width: 100px;
+  border-radius: 27px;
+}
